@@ -13,3 +13,13 @@ cookies.txt
 .env
 venv/
 env/
+.secret_key
+crm.db
+crm.db-journal
+*.db
+__pycache__/
+*.pyc
+cookies.txt
+.env
+venv/
+env/
